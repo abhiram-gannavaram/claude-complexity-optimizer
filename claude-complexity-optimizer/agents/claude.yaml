@@ -1,0 +1,12 @@
+name: complexity-optimizer
+interface:
+  display_name: "Complexity Optimizer"
+  short_description: "Analyze a software codebase for algorithmic complexity and performance hotspots, then propose or implement safe optimizations without breaking behavior."
+  default_prompt: "Use $complexity-optimizer to analyze this codebase and give me a full complexity report."
+model_preferences:
+  default: claude-sonnet-4-6
+  deep_analysis: claude-opus-4-7
+  quick_scan: claude-haiku-4-5-20251001
+extended_thinking:
+  enabled: true
+  use_when: "large or architecturally complex codebases, unclear hot paths, cross-file data flow analysis"

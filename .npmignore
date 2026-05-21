@@ -1,0 +1,16 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Test fixtures (not needed in the package)
+test_scanner/
+test_scanner_iso/
+test_empty/
+
+# Local Claude config
+.claude/
+
+# Dev artifacts
+*.tgz

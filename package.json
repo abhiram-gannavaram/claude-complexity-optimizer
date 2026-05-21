@@ -1,0 +1,41 @@
+{
+  "name": "claude-complexity-optimizer",
+  "version": "0.2.0",
+  "description": "Claude skill for analyzing codebase complexity hotspots and safe performance optimizations.",
+  "license": "MIT",
+  "type": "commonjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kappaemme-git/claude-complexity-optimizer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Kappaemme-git/claude-complexity-optimizer/issues"
+  },
+  "homepage": "https://github.com/Kappaemme-git/claude-complexity-optimizer#readme",
+  "bin": {
+    "claude-complexity-optimizer": "scripts/install.js"
+  },
+  "scripts": {
+    "postinstall": "node scripts/install.js",
+    "install-skill": "node scripts/install.js",
+    "test": "node scripts/test.js",
+    "pack:check": "npm pack --dry-run"
+  },
+  "files": [
+    "claude-complexity-optimizer",
+    "scripts/install.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "claude",
+    "claude-skill",
+    "complexity",
+    "performance",
+    "optimization",
+    "static-analysis"
+  ],
+  "engines": {
+    "node": ">=16.7.0"
+  }
+}
